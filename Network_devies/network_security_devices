@@ -1,0 +1,90 @@
+                 Comparison of Network Device Security Implications
+1. Introduction
+
+Networking devices such as routers, switches, and hubs are essential for building communication infrastructures. While they all forward data, their roles and security implications differ. Understanding these differences is critical for designing secure networks.
+ 
+2. Routers
+
+Functionality
+
+Operates at the Network Layer (Layer 3) of the OSI model.
+
+Connects multiple networks (e.g., LAN to WAN/Internet).
+
+Uses IP addresses to forward packets.
+
+Provides additional features such as firewalling, NAT (Network Address Translation), and VPN support.
+
+Security Implications
+
+Routers are the first line of defense in most networks.
+
+Can block unauthorized traffic using ACLs (Access Control Lists) and firewall rules.
+
+If compromised, attackers may reroute traffic or create man-in-the-middle (MITM) attacks.
+
+Secure configuration (e.g., strong admin passwords, disabling unused services) is critical.
+
+3. Switches
+
+Functionality
+
+Operates at the Data Link Layer (Layer 2) and sometimes Layer 3.
+
+Forwards frames using MAC addresses.
+
+Provides segmentation of traffic within a network (VLANs).
+
+More intelligent than hubs because they send data only to the intended recipient.
+
+Security Implications
+
+By default, switches reduce eavesdropping compared to hubs since they do not broadcast all traffic.
+
+Vulnerable to attacks like MAC flooding and VLAN hopping, which can expose or redirect traffic.
+
+Support port security, 802.1X authentication, and VLAN segmentation to enhance security.
+
+Misconfiguration can lead to network compromise.
+
+4. Hubs
+
+Functionality
+
+Operates at the Physical Layer (Layer 1).
+
+Simple device that broadcasts incoming data to all connected devices, regardless of the destination.
+
+Does not distinguish between devices (no addressing).
+
+Security Implications
+
+Hubs are inherently insecure because every connected device can see all network traffic.
+
+Makes packet sniffing and eavesdropping trivial for attackers.
+
+No support for encryption, authentication, or traffic filtering.
+
+Rarely used in modern networks due to these weaknesses.
+
+
+5. Comparative Analysis
+
+Routers offer the highest level of security capabilities, including firewalls, VPNs, and traffic filtering.
+
+Switches provide moderate security, with features like VLANs and port security, but require proper configuration to prevent attacks.
+
+Hubs provide no security—they expose all traffic to every device, making them unsuitable for secure environments.
+
+
+6. Conclusion
+
+From a security perspective:
+
+Routers act as the primary gatekeepers, defending networks from external threats.
+
+Switches enhance internal security and segmentation, but need hardening to resist attacks.
+
+Hubs should be avoided in secure networks due to their lack of protection and vulnerability to eavesdropping.
+
+In modern network design, hubs are largely obsolete, while routers and switches form the backbone of secure communication infrastructures.
